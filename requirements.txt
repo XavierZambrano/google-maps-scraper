@@ -1,0 +1,16 @@
+# Scraper
+scrapy==2.11.2
+itemadapter==0.9.0
+# Pinned because newer releases can break this Scrapy version
+w3lib==2.2.1
+Twisted==24.3.0
+python-dotenv==1.0.1
+openlocationcode==1.0.1
+
+# Search API (main.py)
+fastapi==0.115.8
+httpx==0.28.1
+scrapyrt==0.16.0
+
+# Tests
+betamax==0.9.0
